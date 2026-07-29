@@ -6,7 +6,7 @@
   <link href="https://healer20.github.io/atom.xml" rel="self"/>
   
   <link href="https://healer20.github.io/"/>
-  <updated>2026-07-29T07:27:30.757Z</updated>
+  <updated>2026-07-29T07:29:10.224Z</updated>
   <id>https://healer20.github.io/</id>
   
   <author>
@@ -21,15 +21,14 @@
     <link href="https://healer20.github.io/2026/07/29/prometheus/"/>
     <id>https://healer20.github.io/2026/07/29/prometheus/</id>
     <published>2026-07-29T07:25:38.000Z</published>
-    <updated>2026-07-29T07:27:30.757Z</updated>
+    <updated>2026-07-29T07:29:10.224Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;p&gt;[TOC]&lt;/p&gt;
-&lt;h1 id=&quot;Prometheus&quot;&gt;&lt;a href=&quot;#Prometheus&quot; class=&quot;headerlink&quot; title=&quot;Prometheus&quot;&gt;&lt;/a&gt;Prometheus&lt;/h1&gt;&lt;h2</summary>
+    <summary type="html">&lt;h1 id=&quot;Prometheus&quot;&gt;&lt;a href=&quot;#Prometheus&quot; class=&quot;headerlink&quot; title=&quot;Prometheus&quot;&gt;&lt;/a&gt;Prometheus&lt;/h1&gt;&lt;h2 id=&quot;1-部署安装prometheus&quot;&gt;&lt;a</summary>
         
       
     
