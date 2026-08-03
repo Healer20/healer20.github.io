@@ -6,7 +6,7 @@
   <link href="https://healer20.github.io/atom.xml" rel="self"/>
   
   <link href="https://healer20.github.io/"/>
-  <updated>2026-07-29T07:29:10.224Z</updated>
+  <updated>2026-08-03T07:39:36.989Z</updated>
   <id>https://healer20.github.io/</id>
   
   <author>
@@ -15,6 +15,29 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>LLM了解</title>
+    <link href="https://healer20.github.io/2026/08/03/LLM%E4%BA%86%E8%A7%A3/"/>
+    <id>https://healer20.github.io/2026/08/03/LLM%E4%BA%86%E8%A7%A3/</id>
+    <published>2026-08-03T07:30:40.000Z</published>
+    <updated>2026-08-03T07:39:36.989Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;“人机共生”</summary>
+        
+      
+    
+    
+    
+    
+    <category term="LLM" scheme="https://healer20.github.io/tags/LLM/"/>
+    
+  </entry>
   
   <entry>
     <title>prometheus</title>
