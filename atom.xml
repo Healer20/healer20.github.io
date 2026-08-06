@@ -6,7 +6,7 @@
   <link href="https://healer20.github.io/atom.xml" rel="self"/>
   
   <link href="https://healer20.github.io/"/>
-  <updated>2026-08-06T04:47:15.085Z</updated>
+  <updated>2026-08-06T09:38:14.783Z</updated>
   <id>https://healer20.github.io/</id>
   
   <author>
@@ -15,6 +15,29 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>ceph_cluster_maintenance</title>
+    <link href="https://healer20.github.io/2026/08/06/ceph-cluster-maintenance/"/>
+    <id>https://healer20.github.io/2026/08/06/ceph-cluster-maintenance/</id>
+    <published>2026-08-06T09:37:08.000Z</published>
+    <updated>2026-08-06T09:38:14.783Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;一、ceph-集群维护&quot;&gt;&lt;a href=&quot;#一、ceph-集群维护&quot; class=&quot;headerlink&quot; title=&quot;一、ceph 集群维护&quot;&gt;&lt;/a&gt;一、ceph 集群维护&lt;/h1&gt;&lt;h2 id=&quot;1-1-通过套接字进行部分操作-不考虑&quot;&gt;&lt;a</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Storage" scheme="https://healer20.github.io/tags/Storage/"/>
+    
+  </entry>
   
   <entry>
     <title>ceph_install_v20.2.2</title>
