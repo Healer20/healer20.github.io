@@ -6,7 +6,7 @@
   <link href="https://healer20.github.io/atom.xml" rel="self"/>
   
   <link href="https://healer20.github.io/"/>
-  <updated>2026-08-06T09:38:14.783Z</updated>
+  <updated>2026-08-07T06:20:23.490Z</updated>
   <id>https://healer20.github.io/</id>
   
   <author>
@@ -15,6 +15,29 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Ceph数据冷热分离</title>
+    <link href="https://healer20.github.io/2026/08/07/Ceph%E6%95%B0%E6%8D%AE%E5%86%B7%E7%83%AD%E5%88%86%E7%A6%BB/"/>
+    <id>https://healer20.github.io/2026/08/07/Ceph%E6%95%B0%E6%8D%AE%E5%86%B7%E7%83%AD%E5%88%86%E7%A6%BB/</id>
+    <published>2026-08-07T06:12:33.000Z</published>
+    <updated>2026-08-07T06:20:23.490Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;1-ceph-crush&quot;&gt;&lt;a href=&quot;#1-ceph-crush&quot; class=&quot;headerlink&quot; title=&quot;1.ceph crush&quot;&gt;&lt;/a&gt;1.ceph crush&lt;/h1&gt;&lt;p&gt;&lt;strong&gt;ceph 集群中由 mon</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Storage" scheme="https://healer20.github.io/tags/Storage/"/>
+    
+  </entry>
   
   <entry>
     <title>ceph_cluster_maintenance</title>
