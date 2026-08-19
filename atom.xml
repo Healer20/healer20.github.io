@@ -6,7 +6,7 @@
   <link href="https://healer20.github.io/atom.xml" rel="self"/>
   
   <link href="https://healer20.github.io/"/>
-  <updated>2026-08-17T03:29:04.868Z</updated>
+  <updated>2026-08-19T01:42:27.780Z</updated>
   <id>https://healer20.github.io/</id>
   
   <author>
@@ -15,6 +15,30 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Cephfs&amp;&amp;rgw</title>
+    <link href="https://healer20.github.io/2026/08/19/Cephfs&amp;&amp;rgw/"/>
+    <id>https://healer20.github.io/2026/08/19/Cephfs&amp;&amp;rgw/</id>
+    <published>2026-08-19T01:40:09.000Z</published>
+    <updated>2026-08-19T01:42:27.780Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;一、CephFS&quot;&gt;&lt;a href=&quot;#一、CephFS&quot; class=&quot;headerlink&quot; title=&quot;一、CephFS&quot;&gt;&lt;/a&gt;一、CephFS&lt;/h1&gt;&lt;blockquote&gt;
+&lt;p&gt;ceph FS 即</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Storage" scheme="https://healer20.github.io/tags/Storage/"/>
+    
+  </entry>
   
   <entry>
     <title>Ceph-RBD</title>
@@ -409,29 +433,6 @@
     
     
     <category term="云原生" scheme="https://healer20.github.io/tags/%E4%BA%91%E5%8E%9F%E7%94%9F/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>KVM</title>
-    <link href="https://healer20.github.io/2026/01/23/KVM/"/>
-    <id>https://healer20.github.io/2026/01/23/KVM/</id>
-    <published>2026-01-23T09:00:27.000Z</published>
-    <updated>2026-01-23T09:23:33.793Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;h1 id=&quot;1-虚拟机软件KVM了解&quot;&gt;&lt;a href=&quot;#1-虚拟机软件KVM了解&quot; class=&quot;headerlink&quot; title=&quot;1.虚拟机软件KVM了解&quot;&gt;&lt;/a&gt;1.虚拟机软件KVM了解&lt;/h1&gt;&lt;h2 id=&quot;1-1虚拟化基础&quot;&gt;&lt;a</summary>
-        
-      
-    
-    
-    
-    
-    <category term="虚拟化" scheme="https://healer20.github.io/tags/%E8%99%9A%E6%8B%9F%E5%8C%96/"/>
     
   </entry>
   
